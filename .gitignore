@@ -19,7 +19,6 @@
 # The .vscode folder contains launch configuration and tasks you configure in
 # VS Code which you may wish to be included in version control, so this line
 # is commented out by default.
-.vscode/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -82,3 +81,5 @@ pubspec_overrides.yaml
 
 # A directory where you put all of your local things that you don't want to push
 .flutter-quill
+config.bat
+node_modules
